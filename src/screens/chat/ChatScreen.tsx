@@ -1,6 +1,5 @@
 import React, {useCallback, useRef, useState} from 'react';
 import {
-  FlatList,
   ScrollView,
   StatusBar,
   StyleSheet,
@@ -21,7 +20,7 @@ function createMessageId(): string {
 }
 
 export function ChatScreen() {
-  const listRef = useRef<FlatList<ChatMessage>>(null);
+  const listRef = useRef<ScrollView>(null);
   const [messagesToDisplay, setMessagesToDisplay] = useState<ChatMessage[]>([]);
   const [showClearModal, setShowClearModal] = useState(false);
 
@@ -48,20 +47,17 @@ export function ChatScreen() {
 
       <ChatHeader onClearPress={() => setShowClearModal(true)} />
 
-      <FlatList
+      <ScrollView
         ref={listRef}
-        data={messagesToDisplay}
-        keyExtractor={item => item.id}
-        renderItem={({item}) => <ChatMessageBubble message={item} />}
         contentContainerStyle={styles.ChatScreenMessagesContent}
-        ItemSeparatorComponent={() => (
-          <View style={styles.ChatScreenMessageGap} />
-        )}
         showsVerticalScrollIndicator={false}
         onContentSizeChange={() =>
           listRef.current?.scrollToEnd({animated: true})
-        }
-      />
+        }>
+        {messagesToDisplay.map(message => (
+          <ChatMessageBubble key={message.id} message={message} />
+        ))}
+      </ScrollView>
 
       <View style={styles.ChatScreenQuestionsFacetChassis}>
         <Text style={styles.ChatScreenQuestionsLabelFiligree}>
@@ -96,12 +92,9 @@ const styles = StyleSheet.create({
   },
   ChatScreenMessagesContent: {
     flexGrow: 1,
+    gap: 12,
     paddingBottom: 12,
     paddingTop: 14,
-  },
-
-  ChatScreenMessageGap: {
-    height: 12,
   },
 
   ChatScreenQuestionsFacetChassis: {
