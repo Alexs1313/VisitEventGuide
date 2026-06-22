@@ -1,4 +1,4 @@
-package com.visiteventguide
+package com.visitevent.explorer
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

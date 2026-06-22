@@ -7,7 +7,7 @@ export const DESIGN_HEIGHT = 852;
 
 export const colors = {
   background: '#08070c',
-  surface: '#030807',
+  surface: 'rgb(34, 2, 2)',
   primary: '#d42030',
   primaryDark: '#8c1420',
   cream: '#f0e8e0',
