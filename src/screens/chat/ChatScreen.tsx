@@ -1,11 +1,5 @@
-import React, {useCallback, useRef, useState} from 'react';
-import {
-  ScrollView,
-  StatusBar,
-  StyleSheet,
-  Text,
-  View,
-} from 'react-native';
+import React, {useCallback, useLayoutEffect, useRef, useState} from 'react';
+import {ScrollView, StatusBar, StyleSheet, Text, View} from 'react-native';
 
 import {ChatHeader} from '../../components/chat/ChatHeader';
 import {ChatMessageBubble} from '../../components/chat/ChatMessageBubble';
@@ -14,6 +8,8 @@ import {ClearConversationModal} from '../../components/chat/ClearConversationMod
 import {CHAT_FAQS} from '../../data/chatFaqs';
 import {colors, fonts} from '../../constants/theme';
 import type {ChatMessage} from '../../types/chat';
+import Orientation from 'react-native-orientation-locker';
+import {useFocusEffect} from '@react-navigation/native';
 
 function createMessageId(): string {
   return `${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
@@ -35,6 +31,15 @@ export function ChatScreen() {
       listRef.current?.scrollToEnd({animated: true});
     });
   }, []);
+
+  useFocusEffect(
+    useCallback(() => {
+      Orientation.lockToPortrait();
+      return () => {
+        Orientation.unlockAllOrientations();
+      };
+    }, []),
+  );
 
   const handleClearConversation = () => {
     setMessagesToDisplay([]);

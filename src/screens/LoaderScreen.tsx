@@ -60,41 +60,33 @@ export function LoaderScreen({onComplete}: LoaderScreenProps) {
   return (
     <View style={styles.LoaderScreenFacetChassis}>
       <StatusBar barStyle="light-content" backgroundColor={colors.background} />
-      <ImageBackground
-        source={icons.loaderBg}
-        style={styles.LoaderScreenBackground}
-        resizeMode="cover">
-        <View style={styles.LoaderScreenOverlayVeil} />
-        <View style={styles.LoaderScreenContent}>
-          <Image
-            source={icons.loaderLogo}
-            style={styles.LoaderScreenLogoSigil}
-            resizeMode="contain"
+
+      <View style={styles.LoaderScreenOverlayVeil} />
+      <View style={styles.LoaderScreenContent}>
+        <Image
+          source={icons.loaderLogo}
+          style={styles.LoaderScreenLogoSigil}
+          resizeMode="contain"
+        />
+
+        <Text style={styles.LoaderScreenBrandFiligree}>{APP_BRAND_LINE}</Text>
+        <Text style={styles.LoaderScreenTitleFiligree}>{APP_TITLE_LINE_1}</Text>
+        <Text style={styles.LoaderScreenTitleFiligree}>{APP_TITLE_LINE_2}</Text>
+
+        <View style={styles.LoaderScreenDividerLintel} />
+
+        <Text style={styles.LoaderScreenStatusFiligree}>
+          {APP_LOADER_STATUS}{' '}
+          <Text style={styles.LoaderScreenStatusAccentFiligree}>· · ·</Text>
+        </Text>
+
+        <View style={styles.LoaderScreenDotsEnclave}>
+          <PaginationDots
+            total={LOADER_DOT_COUNT}
+            activeIndex={activeDotIndex}
           />
-
-          <Text style={styles.LoaderScreenBrandFiligree}>{APP_BRAND_LINE}</Text>
-          <Text style={styles.LoaderScreenTitleFiligree}>
-            {APP_TITLE_LINE_1}
-          </Text>
-          <Text style={styles.LoaderScreenTitleFiligree}>
-            {APP_TITLE_LINE_2}
-          </Text>
-
-          <View style={styles.LoaderScreenDividerLintel} />
-
-          <Text style={styles.LoaderScreenStatusFiligree}>
-            {APP_LOADER_STATUS}{' '}
-            <Text style={styles.LoaderScreenStatusAccentFiligree}>· · ·</Text>
-          </Text>
-
-          <View style={styles.LoaderScreenDotsEnclave}>
-            <PaginationDots
-              total={LOADER_DOT_COUNT}
-              activeIndex={activeDotIndex}
-            />
-          </View>
         </View>
-      </ImageBackground>
+      </View>
     </View>
   );
 }
@@ -119,9 +111,10 @@ const styles = StyleSheet.create({
     paddingHorizontal: 32,
   },
   LoaderScreenLogoSigil: {
-    height: 152,
+    height: 200,
     marginBottom: 28,
-    width: 255,
+    width: 200,
+    borderRadius: 42,
   },
   LoaderScreenBrandFiligree: {
     color: colors.body,

@@ -109,14 +109,14 @@ export const MENU_ITEMS: MenuItem[] = [
     gradient: gradients[0],
   },
   {
-    id: 'casino-garden-flatbread',
-    name: 'Casino Garden Flatbread',
+    id: 'garden-flatbread',
+    name: 'Garden Flatbread',
     tag: 'Share Plate',
     description:
       'Thin flatbread with grilled zucchini, sun-dried tomato cream, feta, olives, and fresh rocket.',
     price: 16,
     prepMinutes: 16,
-    imageKey: 'CasinoGardenFlatbread',
+    imageKey: 'GardenFlatbread',
     gradient: gradients[3],
   },
   {

@@ -17,7 +17,7 @@ export function ChatHeader({onClearPress}: ChatHeaderProps) {
       style={[styles.ChatHeaderFacetChassis, {paddingTop: insets.top + 13}]}>
       <View style={styles.ChatHeaderCopy}>
         <View style={styles.ChatHeaderLogoRing}>
-          <Image source={icons.jacksCasino} style={styles.ChatHeaderLogo} />
+          <Image source={icons.loaderLogo} style={styles.ChatHeaderLogo} />
         </View>
         <View style={styles.ChatHeaderTextBlock}>
           <Text style={styles.ChatHeaderTitleFiligree}>

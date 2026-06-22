@@ -83,7 +83,7 @@ export function EventDetailScreen({eventId, onBack}: EventDetailScreenProps) {
           </Text>
           <Text style={styles.EventDetailScreenLocationFiligree}>
             <Text style={styles.EventDetailScreenPinFiligree}>📍 </Text>
-            {event.location} · Jacks Event Casino
+            {event.location} · Jacks Event
           </Text>
 
           <LinearGradient

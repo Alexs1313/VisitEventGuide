@@ -1,6 +1,6 @@
 workflows:
   ios-workflow:
-    name: 'Visit Jacks Event Casino Guide'
+    name: 'Visit Jacks Event Guide'
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:

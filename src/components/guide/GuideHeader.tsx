@@ -20,7 +20,7 @@ export function GuideHeader() {
           </Text>
         </View>
       </View>
-      <Image source={icons.jacksCasino} style={styles.GuideHeaderIcon} />
+      <Image source={icons.loaderLogo} style={styles.GuideHeaderIcon} />
     </View>
   );
 }

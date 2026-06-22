@@ -3,7 +3,6 @@ import type {ImageSourcePropType} from 'react-native';
 export const icons = {
   loaderBg: require('../assets/visit_event_guide_loader_bg.png'),
   loaderLogo: require('../assets/visit_event_guide_loader_logo.png'),
-  jacksCasino: require('../assets/images/jacks_casino_icon.png'),
 };
 
 export const onboardingBackgrounds = {

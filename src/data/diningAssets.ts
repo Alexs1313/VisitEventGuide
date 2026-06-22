@@ -10,7 +10,7 @@ export const diningImages: DiningImageMap = {
   ForestMushroomParcel: require('../assets/images/ForestMushroomParcel.png'),
   CrispySalmonMosaic: require('../assets/images/CrispySalmonMosaic.png'),
   BlackGarlicChickenCutlet: require('../assets/images/BlackGarlicChickenCutlet.png'),
-  CasinoGardenFlatbread: require('../assets/images/CasinoGardenFlatbread.png'),
+  GardenFlatbread: require('../assets/images/GardenFlatbread.png'),
   GoldenBeetCarpaccio: require('../assets/images/GoldenBeetCarpaccio.png'),
   PeppercornBeefMedallions: require('../assets/images/PeppercornBeefMedallions.png'),
   LemonCloudCheesecake: require('../assets/images/LemonCloudCheesecake.png'),

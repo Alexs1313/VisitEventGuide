@@ -93,8 +93,8 @@ export const CHAT_FAQS: ChatFaq[] = [
       'Some saved or basic information may still be visible, but live updates, requests, pass activation, and current event information may require an internet connection.',
   },
   {
-    id: 'jacks-casino-only',
-    question: 'Is the app only for guests visiting Jacks Casino?',
+    id: 'jacks-event-only',
+    question: 'Is the app only for guests visiting Jacks Event?',
     tag: 'General',
     answer:
       'The app is designed as a visitor companion for guests who want to explore events, dining, guide information, pass access, and guest services connected with their visit.',

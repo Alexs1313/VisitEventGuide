@@ -25,7 +25,7 @@ export function ClubPassHeader({subtitle}: ClubPassHeaderProps) {
           <Text style={styles.ClubPassHeaderSubtitleFiligree}>{subtitle}</Text>
         </View>
       </View>
-      <Image source={icons.jacksCasino} style={styles.ClubPassHeaderLogoSigil} />
+      <Image source={icons.loaderLogo} style={styles.ClubPassHeaderLogoSigil} />
     </View>
   );
 }

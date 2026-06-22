@@ -13,7 +13,7 @@ export const ONBOARDING_STEPS: OnboardingStep[] = [
     image: onboardingBackgrounds.step1,
     title: 'Welcome to \nVisit Jacks',
     description:
-      'Your all-in-one guide to the Jacks Event Casino. Access your club pass, explore dining, browse venue events, discover city attractions, and get instant answers from our guide assistant.',
+      'Your all-in-one guide to the Jacks Event. Access your club pass, explore dining, browse venue events, discover city attractions, and get instant answers from our guide assistant.',
   },
   {
     image: onboardingBackgrounds.step2,
@@ -31,6 +31,6 @@ export const ONBOARDING_STEPS: OnboardingStep[] = [
     image: onboardingBackgrounds.step4,
     title: 'Your Jacks Experience',
     description:
-      'This guide is designed to enhance every step of your visit to Jacks Event Casino — from arrival to dining, entertainment and city exploration. Enjoy your time at the venue.',
+      'This guide is designed to enhance every step of your visit to Jacks Event — from arrival to dining, entertainment and city exploration. Enjoy your time at the venue.',
   },
 ];

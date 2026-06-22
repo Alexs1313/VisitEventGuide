@@ -25,7 +25,7 @@ export function ChatMessageBubble({message}: ChatMessageBubbleProps) {
   return (
     <View style={styles.ChatMessageBubbleAssistantRow}>
       <View style={styles.ChatMessageBubbleAvatarRing}>
-        <Image source={icons.jacksCasino} style={styles.ChatMessageBubbleAvatar} />
+        <Image source={icons.loaderLogo} style={styles.ChatMessageBubbleAvatar} />
       </View>
       <View style={styles.ChatMessageBubbleAssistantFacetChassis}>
         <Text style={styles.ChatMessageBubbleAssistantFiligree}>
